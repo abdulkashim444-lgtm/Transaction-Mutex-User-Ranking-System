@@ -1,3 +1,5 @@
+> **Status: runnable in-memory demo.** State lives in server memory (seeded users, no database, no auth). Verified: `npm install && npm run dev` → http://localhost:3000, `/api/ranking` responds.
+
 # Fair Transaction & User Ranking System
 
 A robust full-stack demonstration of transaction validation, concurrency protection, idempotency handling, and multi-factor ranking fairness. Built with **Express**, **Vite**, **TypeScript**, and **React**.
